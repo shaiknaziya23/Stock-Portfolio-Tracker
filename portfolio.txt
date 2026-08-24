@@ -1,0 +1,5 @@
+STOCK PORTFOLIO TRACKER
+-------------------------
+GOOGL | Quantity: 130 | Price: 140 | Value: 18200
+-------------------------
+Total Investment: 18200
